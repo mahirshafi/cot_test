@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-11-28 01:16 UTC",
+  "updated_at": "2026-12-05 00:46 UTC",
   "data": {
     "EUR": {
       "weeks": [
+        {
+          "date": "2026-12-01",
+          "lev_long": 125459,
+          "lev_short": 188160,
+          "net_lev": -62701,
+          "asset_long": 482677,
+          "asset_short": 294440,
+          "net_asset": 188237,
+          "dealer_long": 32698,
+          "dealer_short": 201823,
+          "nonrept_long": 89259,
+          "nonrept_short": 56973,
+          "net_noncomm": 125536,
+          "noncomm_long": 125459,
+          "noncomm_short": 188160,
+          "comm_long": 482677,
+          "comm_short": 294440,
+          "net_comm": 188237,
+          "cot_index": 15.0,
+          "wow_change": 31197
+        },
+        {
+          "date": "2026-11-24",
+          "lev_long": 125272,
+          "lev_short": 181495,
+          "net_lev": -56223,
+          "asset_long": 472947,
+          "asset_short": 322385,
+          "net_asset": 150562,
+          "dealer_long": 34872,
+          "dealer_short": 173276,
+          "nonrept_long": 87142,
+          "nonrept_short": 58062,
+          "net_noncomm": 94339,
+          "noncomm_long": 125272,
+          "noncomm_short": 181495,
+          "comm_long": 472947,
+          "comm_short": 322385,
+          "net_comm": 150562,
+          "cot_index": 7.1,
+          "wow_change": 23692
+        },
         {
           "date": "2026-11-17",
           "lev_long": 116493,
@@ -1051,78 +1093,78 @@
           "comm_short": 144195,
           "net_comm": 373676,
           "cot_index": 88.5,
-          "wow_change": 34256
-        },
-        {
-          "date": "2025-12-02",
-          "lev_long": 90775,
-          "lev_short": 71503,
-          "net_lev": 19272,
-          "asset_long": 508867,
-          "asset_short": 147114,
-          "net_asset": 361753,
-          "dealer_long": 70809,
-          "dealer_short": 505736,
-          "nonrept_long": 92343,
-          "nonrept_short": 45044,
-          "net_noncomm": 381025,
-          "noncomm_long": 90775,
-          "noncomm_short": 71503,
-          "comm_long": 508867,
-          "comm_short": 147114,
-          "net_comm": 361753,
-          "cot_index": 79.8,
-          "wow_change": 16539
-        },
-        {
-          "date": "2025-11-25",
-          "lev_long": 90941,
-          "lev_short": 76217,
-          "net_lev": 14724,
-          "asset_long": 500319,
-          "asset_short": 150557,
-          "net_asset": 349762,
-          "dealer_long": 73064,
-          "dealer_short": 484010,
-          "nonrept_long": 90477,
-          "nonrept_short": 47572,
-          "net_noncomm": 364486,
-          "noncomm_long": 90941,
-          "noncomm_short": 76217,
-          "comm_long": 500319,
-          "comm_short": 150557,
-          "net_comm": 349762,
-          "cot_index": 75.6,
           "wow_change": 0
         }
       ],
       "latest": {
-        "date": "2026-11-17",
-        "lev_long": 116493,
-        "lev_short": 193080,
-        "net_lev": -76587,
-        "asset_long": 484828,
-        "asset_short": 337594,
-        "net_asset": 147234,
-        "dealer_long": 48836,
-        "dealer_short": 167229,
-        "nonrept_long": 89829,
-        "nonrept_short": 56411,
-        "net_noncomm": 70647,
-        "noncomm_long": 116493,
-        "noncomm_short": 193080,
-        "comm_long": 484828,
-        "comm_short": 337594,
-        "net_comm": 147234,
-        "cot_index": 1.1,
-        "wow_change": -23154
+        "date": "2026-12-01",
+        "lev_long": 125459,
+        "lev_short": 188160,
+        "net_lev": -62701,
+        "asset_long": 482677,
+        "asset_short": 294440,
+        "net_asset": 188237,
+        "dealer_long": 32698,
+        "dealer_short": 201823,
+        "nonrept_long": 89259,
+        "nonrept_short": 56973,
+        "net_noncomm": 125536,
+        "noncomm_long": 125459,
+        "noncomm_short": 188160,
+        "comm_long": 482677,
+        "comm_short": 294440,
+        "net_comm": 188237,
+        "cot_index": 15.0,
+        "wow_change": 31197
       },
       "52w_high": 460742,
       "52w_low": 66366,
-      "cot_index": 1.1
+      "cot_index": 15.0
     },
     "GBP": {
       "weeks": [
+        {
+          "date": "2026-12-01",
+          "lev_long": 71057,
+          "lev_short": 50364,
+          "net_lev": 20693,
+          "asset_long": 20673,
+          "asset_short": 115258,
+          "net_asset": -94585,
+          "dealer_long": 125102,
+          "dealer_short": 31577,
+          "nonrept_long": 21313,
+          "nonrept_short": 39253,
+          "net_noncomm": -73892,
+          "noncomm_long": 71057,
+          "noncomm_short": 50364,
+          "comm_long": 20673,
+          "comm_short": 115258,
+          "net_comm": -94585,
+          "cot_index": 61.5,
+          "wow_change": -1694
+        },
+        {
+          "date": "2026-11-24",
+          "lev_long": 72815,
+          "lev_short": 45907,
+          "net_lev": 26908,
+          "asset_long": 20447,
+          "asset_short": 119553,
+          "net_asset": -99106,
+          "dealer_long": 98467,
+          "dealer_short": 9114,
+          "nonrept_long": 21793,
+          "nonrept_short": 37394,
+          "net_noncomm": -72198,
+          "noncomm_long": 72815,
+          "noncomm_short": 45907,
+          "comm_long": 20447,
+          "comm_short": 119553,
+          "net_comm": -99106,
+          "cot_index": 63.0,
+          "wow_change": 3627
+        },
         {
           "date": "2026-11-17",
           "lev_long": 71766,
@@ -2171,78 +2213,78 @@
           "comm_short": 139428,
           "net_comm": -105618,
           "cot_index": 38.6,
-          "wow_change": 10538
-        },
-        {
-          "date": "2025-12-02",
-          "lev_long": 52318,
-          "lev_short": 47453,
-          "net_lev": 4865,
-          "asset_long": 27982,
-          "asset_short": 142535,
-          "net_asset": -114553,
-          "dealer_long": 166826,
-          "dealer_short": 48339,
-          "nonrept_long": 26040,
-          "nonrept_short": 35075,
-          "net_noncomm": -109688,
-          "noncomm_long": 52318,
-          "noncomm_short": 47453,
-          "comm_long": 27982,
-          "comm_short": 142535,
-          "net_comm": -114553,
-          "cot_index": 29.1,
-          "wow_change": 13078
-        },
-        {
-          "date": "2025-11-25",
-          "lev_long": 51338,
-          "lev_short": 52667,
-          "net_lev": -1329,
-          "asset_long": 21394,
-          "asset_short": 142831,
-          "net_asset": -121437,
-          "dealer_long": 182507,
-          "dealer_short": 49061,
-          "nonrept_long": 26262,
-          "nonrept_short": 35041,
-          "net_noncomm": -122766,
-          "noncomm_long": 51338,
-          "noncomm_short": 52667,
-          "comm_long": 21394,
-          "comm_short": 142831,
-          "net_comm": -121437,
-          "cot_index": 17.3,
           "wow_change": 0
         }
       ],
       "latest": {
-        "date": "2026-11-17",
-        "lev_long": 71766,
-        "lev_short": 42976,
-        "net_lev": 28790,
-        "asset_long": 19011,
-        "asset_short": 123626,
-        "net_asset": -104615,
-        "dealer_long": 100363,
-        "dealer_short": 10835,
-        "nonrept_long": 23490,
-        "nonrept_short": 36040,
-        "net_noncomm": -75825,
-        "noncomm_long": 71766,
-        "noncomm_short": 42976,
-        "comm_long": 19011,
-        "comm_short": 123626,
-        "net_comm": -104615,
-        "cot_index": 59.7,
-        "wow_change": -4360
+        "date": "2026-12-01",
+        "lev_long": 71057,
+        "lev_short": 50364,
+        "net_lev": 20693,
+        "asset_long": 20673,
+        "asset_short": 115258,
+        "net_asset": -94585,
+        "dealer_long": 125102,
+        "dealer_short": 31577,
+        "nonrept_long": 21313,
+        "nonrept_short": 39253,
+        "net_noncomm": -73892,
+        "noncomm_long": 71057,
+        "noncomm_short": 50364,
+        "comm_long": 20673,
+        "comm_short": 115258,
+        "net_comm": -94585,
+        "cot_index": 61.5,
+        "wow_change": -1694
       },
       "52w_high": -31277,
       "52w_low": -141857,
-      "cot_index": 59.7
+      "cot_index": 61.5
     },
     "JPY": {
       "weeks": [
+        {
+          "date": "2026-12-01",
+          "lev_long": 85180,
+          "lev_short": 110692,
+          "net_lev": -25512,
+          "asset_long": 140333,
+          "asset_short": 87286,
+          "net_asset": 53047,
+          "dealer_long": 55104,
+          "dealer_short": 129309,
+          "nonrept_long": 34920,
+          "nonrept_short": 47159,
+          "net_noncomm": 27535,
+          "noncomm_long": 85180,
+          "noncomm_short": 110692,
+          "comm_long": 140333,
+          "comm_short": 87286,
+          "net_comm": 53047,
+          "cot_index": 79.3,
+          "wow_change": -55329
+        },
+        {
+          "date": "2026-11-24",
+          "lev_long": 97838,
+          "lev_short": 105520,
+          "net_lev": -7682,
+          "asset_long": 175922,
+          "asset_short": 85376,
+          "net_asset": 90546,
+          "dealer_long": 9279,
+          "dealer_short": 147923,
+          "nonrept_long": 31889,
+          "nonrept_short": 36718,
+          "net_noncomm": 82864,
+          "noncomm_long": 97838,
+          "noncomm_short": 105520,
+          "comm_long": 175922,
+          "comm_short": 85376,
+          "net_comm": 90546,
+          "cot_index": 100.0,
+          "wow_change": 21973
+        },
         {
           "date": "2026-11-17",
           "lev_long": 93108,
@@ -2261,7 +2303,7 @@
           "comm_long": 171170,
           "comm_short": 86489,
           "net_comm": 84681,
-          "cot_index": 93.8,
+          "cot_index": 91.8,
           "wow_change": -12598
         },
         {
@@ -2282,7 +2324,7 @@
           "comm_long": 161322,
           "comm_short": 70978,
           "net_comm": 90344,
-          "cot_index": 98.7,
+          "cot_index": 96.5,
           "wow_change": 8919
         },
         {
@@ -2303,7 +2345,7 @@
           "comm_long": 151254,
           "comm_short": 71867,
           "net_comm": 79387,
-          "cot_index": 95.3,
+          "cot_index": 93.2,
           "wow_change": -11991
         },
         {
@@ -2324,7 +2366,7 @@
           "comm_long": 161424,
           "comm_short": 70233,
           "net_comm": 91191,
-          "cot_index": 99.8,
+          "cot_index": 97.6,
           "wow_change": 20348
         },
         {
@@ -2345,7 +2387,7 @@
           "comm_long": 151477,
           "comm_short": 72374,
           "net_comm": 79103,
-          "cot_index": 92.1,
+          "cot_index": 90.1,
           "wow_change": 24067
         },
         {
@@ -2366,7 +2408,7 @@
           "comm_long": 146227,
           "comm_short": 80408,
           "net_comm": 65819,
-          "cot_index": 82.9,
+          "cot_index": 81.1,
           "wow_change": -10606
         },
         {
@@ -2387,7 +2429,7 @@
           "comm_long": 143300,
           "comm_short": 75505,
           "net_comm": 67795,
-          "cot_index": 86.9,
+          "cot_index": 85.0,
           "wow_change": 5279
         },
         {
@@ -2408,7 +2450,7 @@
           "comm_long": 117526,
           "comm_short": 65892,
           "net_comm": 51634,
-          "cot_index": 84.9,
+          "cot_index": 83.1,
           "wow_change": -11579
         },
         {
@@ -2429,7 +2471,7 @@
           "comm_long": 110732,
           "comm_short": 69103,
           "net_comm": 41629,
-          "cot_index": 89.3,
+          "cot_index": 87.4,
           "wow_change": -27963
         },
         {
@@ -2450,7 +2492,7 @@
           "comm_long": 118873,
           "comm_short": 65028,
           "net_comm": 53845,
-          "cot_index": 100.0,
+          "cot_index": 97.8,
           "wow_change": 126683
         },
         {
@@ -2471,7 +2513,7 @@
           "comm_long": 77576,
           "comm_short": 78146,
           "net_comm": -570,
-          "cot_index": 51.7,
+          "cot_index": 50.5,
           "wow_change": 77041
         },
         {
@@ -2492,7 +2534,7 @@
           "comm_long": 70419,
           "comm_short": 94940,
           "net_comm": -24521,
-          "cot_index": 22.3,
+          "cot_index": 21.8,
           "wow_change": -29551
         },
         {
@@ -2513,7 +2555,7 @@
           "comm_long": 71421,
           "comm_short": 91537,
           "net_comm": -20116,
-          "cot_index": 33.5,
+          "cot_index": 32.8,
           "wow_change": -3444
         },
         {
@@ -2534,7 +2576,7 @@
           "comm_long": 71829,
           "comm_short": 97572,
           "net_comm": -25743,
-          "cot_index": 34.9,
+          "cot_index": 34.1,
           "wow_change": -14393
         },
         {
@@ -2555,7 +2597,7 @@
           "comm_long": 72247,
           "comm_short": 98498,
           "net_comm": -26251,
-          "cot_index": 40.3,
+          "cot_index": 39.5,
           "wow_change": 23926
         },
         {
@@ -2576,7 +2618,7 @@
           "comm_long": 72815,
           "comm_short": 115237,
           "net_comm": -42422,
-          "cot_index": 31.2,
+          "cot_index": 30.5,
           "wow_change": 81800
         },
         {
@@ -2618,7 +2660,7 @@
           "comm_long": 72045,
           "comm_short": 151951,
           "net_comm": -79906,
-          "cot_index": 3.4,
+          "cot_index": 3.3,
           "wow_change": -31813
         },
         {
@@ -2639,7 +2681,7 @@
           "comm_long": 74624,
           "comm_short": 128441,
           "net_comm": -53817,
-          "cot_index": 15.6,
+          "cot_index": 15.2,
           "wow_change": -5542
         },
         {
@@ -2660,7 +2702,7 @@
           "comm_long": 74113,
           "comm_short": 122766,
           "net_comm": -48653,
-          "cot_index": 17.7,
+          "cot_index": 17.3,
           "wow_change": 45357
         },
         {
@@ -2702,7 +2744,7 @@
           "comm_long": 72898,
           "comm_short": 151262,
           "net_comm": -78364,
-          "cot_index": 3.7,
+          "cot_index": 3.6,
           "wow_change": 2967
         },
         {
@@ -2765,7 +2807,7 @@
           "comm_long": 69418,
           "comm_short": 135430,
           "net_comm": -66012,
-          "cot_index": 11.8,
+          "cot_index": 11.6,
           "wow_change": -24820
         },
         {
@@ -2786,7 +2828,7 @@
           "comm_long": 69072,
           "comm_short": 127819,
           "net_comm": -58747,
-          "cot_index": 21.3,
+          "cot_index": 20.8,
           "wow_change": -22424
         },
         {
@@ -2807,7 +2849,7 @@
           "comm_long": 66551,
           "comm_short": 108437,
           "net_comm": -41886,
-          "cot_index": 29.8,
+          "cot_index": 29.2,
           "wow_change": -24399
         },
         {
@@ -2828,7 +2870,7 @@
           "comm_long": 66868,
           "comm_short": 86860,
           "net_comm": -19992,
-          "cot_index": 39.2,
+          "cot_index": 38.3,
           "wow_change": -18939
         },
         {
@@ -2849,7 +2891,7 @@
           "comm_long": 69171,
           "comm_short": 79767,
           "net_comm": -10596,
-          "cot_index": 46.4,
+          "cot_index": 45.4,
           "wow_change": 38859
         },
         {
@@ -2870,7 +2912,7 @@
           "comm_long": 66512,
           "comm_short": 93062,
           "net_comm": -26550,
-          "cot_index": 31.6,
+          "cot_index": 30.9,
           "wow_change": -19457
         },
         {
@@ -2891,7 +2933,7 @@
           "comm_long": 61044,
           "comm_short": 75442,
           "net_comm": -14398,
-          "cot_index": 39.0,
+          "cot_index": 38.1,
           "wow_change": -18417
         },
         {
@@ -2912,7 +2954,7 @@
           "comm_long": 62664,
           "comm_short": 72697,
           "net_comm": -10033,
-          "cot_index": 46.0,
+          "cot_index": 45.0,
           "wow_change": 2577
         },
         {
@@ -2933,7 +2975,7 @@
           "comm_long": 60061,
           "comm_short": 76006,
           "net_comm": -15945,
-          "cot_index": 45.0,
+          "cot_index": 44.0,
           "wow_change": -17228
         },
         {
@@ -2954,7 +2996,7 @@
           "comm_long": 63211,
           "comm_short": 66856,
           "net_comm": -3645,
-          "cot_index": 51.6,
+          "cot_index": 50.5,
           "wow_change": 11275
         },
         {
@@ -2975,7 +3017,7 @@
           "comm_long": 58266,
           "comm_short": 64516,
           "net_comm": -6250,
-          "cot_index": 47.3,
+          "cot_index": 46.3,
           "wow_change": 4766
         },
         {
@@ -2996,7 +3038,7 @@
           "comm_long": 67607,
           "comm_short": 68046,
           "net_comm": -439,
-          "cot_index": 45.5,
+          "cot_index": 44.5,
           "wow_change": -19480
         },
         {
@@ -3017,7 +3059,7 @@
           "comm_long": 65494,
           "comm_short": 62663,
           "net_comm": 2831,
-          "cot_index": 52.9,
+          "cot_index": 51.8,
           "wow_change": -30067
         },
         {
@@ -3038,7 +3080,7 @@
           "comm_long": 70024,
           "comm_short": 52120,
           "net_comm": 17904,
-          "cot_index": 64.4,
+          "cot_index": 63.0,
           "wow_change": -20976
         },
         {
@@ -3059,7 +3101,7 @@
           "comm_long": 75219,
           "comm_short": 44247,
           "net_comm": 30972,
-          "cot_index": 72.4,
+          "cot_index": 70.8,
           "wow_change": -6570
         },
         {
@@ -3080,7 +3122,7 @@
           "comm_long": 76665,
           "comm_short": 36119,
           "net_comm": 40546,
-          "cot_index": 74.9,
+          "cot_index": 73.3,
           "wow_change": 39576
         },
         {
@@ -3101,7 +3143,7 @@
           "comm_long": 73114,
           "comm_short": 47598,
           "net_comm": 25516,
-          "cot_index": 59.8,
+          "cot_index": 58.5,
           "wow_change": -6529
         },
         {
@@ -3122,7 +3164,7 @@
           "comm_long": 73288,
           "comm_short": 40658,
           "net_comm": 32630,
-          "cot_index": 62.3,
+          "cot_index": 60.9,
           "wow_change": 21447
         },
         {
@@ -3143,7 +3185,7 @@
           "comm_long": 69676,
           "comm_short": 41179,
           "net_comm": 28497,
-          "cot_index": 54.1,
+          "cot_index": 52.9,
           "wow_change": 23738
         },
         {
@@ -3164,7 +3206,7 @@
           "comm_long": 65185,
           "comm_short": 47455,
           "net_comm": 17730,
-          "cot_index": 45.0,
+          "cot_index": 44.1,
           "wow_change": 3420
         },
         {
@@ -3185,7 +3227,7 @@
           "comm_long": 75804,
           "comm_short": 47581,
           "net_comm": 28223,
-          "cot_index": 43.7,
+          "cot_index": 42.8,
           "wow_change": -53645
         },
         {
@@ -3206,7 +3248,7 @@
           "comm_long": 92396,
           "comm_short": 45948,
           "net_comm": 46448,
-          "cot_index": 64.2,
+          "cot_index": 62.8,
           "wow_change": 3914
         },
         {
@@ -3227,7 +3269,7 @@
           "comm_long": 102560,
           "comm_short": 49109,
           "net_comm": 53451,
-          "cot_index": 62.7,
+          "cot_index": 61.3,
           "wow_change": 9112
         },
         {
@@ -3248,7 +3290,7 @@
           "comm_long": 102008,
           "comm_short": 53660,
           "net_comm": 48348,
-          "cot_index": 59.2,
+          "cot_index": 57.9,
           "wow_change": -5913
         },
         {
@@ -3269,7 +3311,7 @@
           "comm_long": 108980,
           "comm_short": 50235,
           "net_comm": 58745,
-          "cot_index": 61.5,
+          "cot_index": 60.2,
           "wow_change": -11732
         },
         {
@@ -3290,79 +3332,79 @@
           "comm_long": 135901,
           "comm_short": 59370,
           "net_comm": 76531,
-          "cot_index": 66.0,
-          "wow_change": -22664
-        },
-        {
-          "date": "2025-12-02",
-          "lev_long": 51732,
-          "lev_short": 113207,
-          "net_lev": -61475,
-          "asset_long": 131689,
-          "asset_short": 59713,
-          "net_asset": 71976,
-          "dealer_long": 19516,
-          "dealer_short": 111032,
-          "nonrept_long": 42706,
-          "nonrept_short": 41001,
-          "net_noncomm": 10501,
-          "noncomm_long": 51732,
-          "noncomm_short": 113207,
-          "comm_long": 131689,
-          "comm_short": 59713,
-          "net_comm": 71976,
-          "cot_index": 74.6,
-          "wow_change": -6014
-        },
-        {
-          "date": "2025-11-25",
-          "lev_long": 48541,
-          "lev_short": 102135,
-          "net_lev": -53594,
-          "asset_long": 130968,
-          "asset_short": 60859,
-          "net_asset": 70109,
-          "dealer_long": 17364,
-          "dealer_short": 103853,
-          "nonrept_long": 42707,
-          "nonrept_short": 41740,
-          "net_noncomm": 16515,
-          "noncomm_long": 48541,
-          "noncomm_short": 102135,
-          "comm_long": 130968,
-          "comm_short": 60859,
-          "net_comm": 70109,
-          "cot_index": 76.9,
+          "cot_index": 64.5,
           "wow_change": 0
         }
       ],
       "latest": {
-        "date": "2026-11-17",
-        "lev_long": 93108,
-        "lev_short": 116898,
-        "net_lev": -23790,
-        "asset_long": 171170,
-        "asset_short": 86489,
-        "net_asset": 84681,
-        "dealer_long": 12833,
-        "dealer_short": 126464,
-        "nonrept_long": 34496,
-        "nonrept_short": 39313,
-        "net_noncomm": 60891,
-        "noncomm_long": 93108,
-        "noncomm_short": 116898,
-        "comm_long": 171170,
-        "comm_short": 86489,
-        "net_comm": 84681,
-        "cot_index": 93.8,
-        "wow_change": -12598
+        "date": "2026-12-01",
+        "lev_long": 85180,
+        "lev_short": 110692,
+        "net_lev": -25512,
+        "asset_long": 140333,
+        "asset_short": 87286,
+        "net_asset": 53047,
+        "dealer_long": 55104,
+        "dealer_short": 129309,
+        "nonrept_long": 34920,
+        "nonrept_short": 47159,
+        "net_noncomm": 27535,
+        "noncomm_long": 85180,
+        "noncomm_short": 110692,
+        "comm_long": 140333,
+        "comm_short": 87286,
+        "net_comm": 53047,
+        "cot_index": 79.3,
+        "wow_change": -55329
       },
-      "52w_high": 77015,
+      "52w_high": 82864,
       "52w_low": -185047,
-      "cot_index": 93.8
+      "cot_index": 79.3
     },
     "CHF": {
       "weeks": [
+        {
+          "date": "2026-12-01",
+          "lev_long": 9983,
+          "lev_short": 22038,
+          "net_lev": -12055,
+          "asset_long": 21653,
+          "asset_short": 36280,
+          "net_asset": -14627,
+          "dealer_long": 72551,
+          "dealer_short": 37485,
+          "nonrept_long": 12182,
+          "nonrept_short": 21184,
+          "net_noncomm": -26682,
+          "noncomm_long": 9983,
+          "noncomm_short": 22038,
+          "comm_long": 21653,
+          "comm_short": 36280,
+          "net_comm": -14627,
+          "cot_index": 98.9,
+          "wow_change": -326
+        },
+        {
+          "date": "2026-11-24",
+          "lev_long": 8468,
+          "lev_short": 25270,
+          "net_lev": -16802,
+          "asset_long": 31336,
+          "asset_short": 40890,
+          "net_asset": -9554,
+          "dealer_long": 64920,
+          "dealer_short": 26283,
+          "nonrept_long": 10879,
+          "nonrept_short": 24178,
+          "net_noncomm": -26356,
+          "noncomm_long": 8468,
+          "noncomm_short": 25270,
+          "comm_long": 31336,
+          "comm_short": 40890,
+          "net_comm": -9554,
+          "cot_index": 100.0,
+          "wow_change": 4611
+        },
         {
           "date": "2026-11-17",
           "lev_long": 6538,
@@ -3381,7 +3423,7 @@
           "comm_long": 31323,
           "comm_short": 42527,
           "net_comm": -11204,
-          "cot_index": 93.5,
+          "cot_index": 84.3,
           "wow_change": -1728
         },
         {
@@ -3402,7 +3444,7 @@
           "comm_long": 30557,
           "comm_short": 43726,
           "net_comm": -13169,
-          "cot_index": 100.0,
+          "cot_index": 90.2,
           "wow_change": 8459
         },
         {
@@ -3423,7 +3465,7 @@
           "comm_long": 26973,
           "comm_short": 47826,
           "net_comm": -20853,
-          "cot_index": 68.1,
+          "cot_index": 61.4,
           "wow_change": 4871
         },
         {
@@ -3444,7 +3486,7 @@
           "comm_long": 23343,
           "comm_short": 48410,
           "net_comm": -25067,
-          "cot_index": 49.7,
+          "cot_index": 44.8,
           "wow_change": -3427
         },
         {
@@ -3465,7 +3507,7 @@
           "comm_long": 26680,
           "comm_short": 52215,
           "net_comm": -25535,
-          "cot_index": 62.6,
+          "cot_index": 56.5,
           "wow_change": 7255
         },
         {
@@ -3486,7 +3528,7 @@
           "comm_long": 22676,
           "comm_short": 54132,
           "net_comm": -31456,
-          "cot_index": 35.2,
+          "cot_index": 31.8,
           "wow_change": 2332
         },
         {
@@ -3507,7 +3549,7 @@
           "comm_long": 19529,
           "comm_short": 56908,
           "net_comm": -37379,
-          "cot_index": 26.4,
+          "cot_index": 23.8,
           "wow_change": 1677
         },
         {
@@ -3528,7 +3570,7 @@
           "comm_long": 18374,
           "comm_short": 54785,
           "net_comm": -36411,
-          "cot_index": 20.1,
+          "cot_index": 18.1,
           "wow_change": 1574
         },
         {
@@ -3549,7 +3591,7 @@
           "comm_long": 16431,
           "comm_short": 51954,
           "net_comm": -35523,
-          "cot_index": 14.1,
+          "cot_index": 12.7,
           "wow_change": -895
         },
         {
@@ -3570,7 +3612,7 @@
           "comm_long": 13903,
           "comm_short": 50024,
           "net_comm": -36121,
-          "cot_index": 17.5,
+          "cot_index": 15.8,
           "wow_change": -1968
         },
         {
@@ -3591,7 +3633,7 @@
           "comm_long": 13217,
           "comm_short": 48894,
           "net_comm": -35677,
-          "cot_index": 24.9,
+          "cot_index": 22.5,
           "wow_change": -6702
         },
         {
@@ -3612,7 +3654,7 @@
           "comm_long": 12689,
           "comm_short": 44806,
           "net_comm": -32117,
-          "cot_index": 50.2,
+          "cot_index": 45.3,
           "wow_change": -4935
         },
         {
@@ -3633,7 +3675,7 @@
           "comm_long": 12676,
           "comm_short": 41331,
           "net_comm": -28655,
-          "cot_index": 68.9,
+          "cot_index": 62.1,
           "wow_change": 8661
         },
         {
@@ -3654,7 +3696,7 @@
           "comm_long": 7001,
           "comm_short": 44071,
           "net_comm": -37070,
-          "cot_index": 36.2,
+          "cot_index": 32.6,
           "wow_change": 3613
         },
         {
@@ -3675,7 +3717,7 @@
           "comm_long": 4509,
           "comm_short": 42831,
           "net_comm": -38322,
-          "cot_index": 22.5,
+          "cot_index": 20.3,
           "wow_change": 97
         },
         {
@@ -3696,7 +3738,7 @@
           "comm_long": 4571,
           "comm_short": 44338,
           "net_comm": -39767,
-          "cot_index": 22.2,
+          "cot_index": 20.0,
           "wow_change": -3
         },
         {
@@ -3717,7 +3759,7 @@
           "comm_long": 4725,
           "comm_short": 44926,
           "net_comm": -40201,
-          "cot_index": 22.2,
+          "cot_index": 20.0,
           "wow_change": -3393
         },
         {
@@ -3738,7 +3780,7 @@
           "comm_long": 6652,
           "comm_short": 44210,
           "net_comm": -37558,
-          "cot_index": 35.0,
+          "cot_index": 31.6,
           "wow_change": 4634
         },
         {
@@ -3759,7 +3801,7 @@
           "comm_long": 6818,
           "comm_short": 48407,
           "net_comm": -41589,
-          "cot_index": 17.5,
+          "cot_index": 15.8,
           "wow_change": -563
         },
         {
@@ -3780,7 +3822,7 @@
           "comm_long": 6944,
           "comm_short": 50252,
           "net_comm": -43308,
-          "cot_index": 19.6,
+          "cot_index": 17.7,
           "wow_change": 469
         },
         {
@@ -3801,7 +3843,7 @@
           "comm_long": 7019,
           "comm_short": 48348,
           "net_comm": -41329,
-          "cot_index": 17.8,
+          "cot_index": 16.1,
           "wow_change": 2590
         },
         {
@@ -3822,7 +3864,7 @@
           "comm_long": 8112,
           "comm_short": 47881,
           "net_comm": -39769,
-          "cot_index": 8.1,
+          "cot_index": 7.3,
           "wow_change": -2854
         },
         {
@@ -3843,7 +3885,7 @@
           "comm_long": 7991,
           "comm_short": 46356,
           "net_comm": -38365,
-          "cot_index": 18.8,
+          "cot_index": 17.0,
           "wow_change": -3393
         },
         {
@@ -3864,7 +3906,7 @@
           "comm_long": 6450,
           "comm_short": 43003,
           "net_comm": -36553,
-          "cot_index": 31.7,
+          "cot_index": 28.6,
           "wow_change": -4872
         },
         {
@@ -3885,7 +3927,7 @@
           "comm_long": 6528,
           "comm_short": 39045,
           "net_comm": -32517,
-          "cot_index": 50.1,
+          "cot_index": 45.1,
           "wow_change": 1279
         },
         {
@@ -3906,7 +3948,7 @@
           "comm_long": 5971,
           "comm_short": 44893,
           "net_comm": -38922,
-          "cot_index": 45.2,
+          "cot_index": 40.8,
           "wow_change": 2962
         },
         {
@@ -3927,7 +3969,7 @@
           "comm_long": 5836,
           "comm_short": 47698,
           "net_comm": -41862,
-          "cot_index": 34.0,
+          "cot_index": 30.7,
           "wow_change": -1228
         },
         {
@@ -3948,7 +3990,7 @@
           "comm_long": 5638,
           "comm_short": 43409,
           "net_comm": -37771,
-          "cot_index": 38.7,
+          "cot_index": 34.9,
           "wow_change": -1232
         },
         {
@@ -3969,7 +4011,7 @@
           "comm_long": 5670,
           "comm_short": 43283,
           "net_comm": -37613,
-          "cot_index": 43.3,
+          "cot_index": 39.1,
           "wow_change": -1539
         },
         {
@@ -3990,7 +4032,7 @@
           "comm_long": 6003,
           "comm_short": 43537,
           "net_comm": -37534,
-          "cot_index": 49.1,
+          "cot_index": 44.3,
           "wow_change": -1475
         },
         {
@@ -4011,7 +4053,7 @@
           "comm_long": 6187,
           "comm_short": 43654,
           "net_comm": -37467,
-          "cot_index": 54.7,
+          "cot_index": 49.3,
           "wow_change": 3753
         },
         {
@@ -4032,7 +4074,7 @@
           "comm_long": 6293,
           "comm_short": 47858,
           "net_comm": -41565,
-          "cot_index": 40.5,
+          "cot_index": 36.6,
           "wow_change": -2799
         },
         {
@@ -4053,7 +4095,7 @@
           "comm_long": 5792,
           "comm_short": 47882,
           "net_comm": -42090,
-          "cot_index": 51.1,
+          "cot_index": 46.1,
           "wow_change": -3869
         },
         {
@@ -4074,7 +4116,7 @@
           "comm_long": 5758,
           "comm_short": 45566,
           "net_comm": -39808,
-          "cot_index": 65.7,
+          "cot_index": 59.3,
           "wow_change": -1557
         },
         {
@@ -4095,7 +4137,7 @@
           "comm_long": 5541,
           "comm_short": 42537,
           "net_comm": -36996,
-          "cot_index": 71.6,
+          "cot_index": 64.6,
           "wow_change": -2627
         },
         {
@@ -4116,7 +4158,7 @@
           "comm_long": 5615,
           "comm_short": 40262,
           "net_comm": -34647,
-          "cot_index": 81.5,
+          "cot_index": 73.5,
           "wow_change": 15949
         },
         {
@@ -4137,7 +4179,7 @@
           "comm_long": 5888,
           "comm_short": 60251,
           "net_comm": -54363,
-          "cot_index": 21.3,
+          "cot_index": 19.2,
           "wow_change": -12
         },
         {
@@ -4158,7 +4200,7 @@
           "comm_long": 5352,
           "comm_short": 59879,
           "net_comm": -54527,
-          "cot_index": 21.3,
+          "cot_index": 19.2,
           "wow_change": 1217
         },
         {
@@ -4179,7 +4221,7 @@
           "comm_long": 4910,
           "comm_short": 60061,
           "net_comm": -55151,
-          "cot_index": 16.7,
+          "cot_index": 15.1,
           "wow_change": 128
         },
         {
@@ -4200,7 +4242,7 @@
           "comm_long": 4803,
           "comm_short": 58674,
           "net_comm": -53871,
-          "cot_index": 16.3,
+          "cot_index": 14.7,
           "wow_change": 1954
         },
         {
@@ -4221,7 +4263,7 @@
           "comm_long": 4803,
           "comm_short": 57373,
           "net_comm": -52570,
-          "cot_index": 8.9,
+          "cot_index": 8.0,
           "wow_change": -2459
         },
         {
@@ -4242,7 +4284,7 @@
           "comm_long": 5365,
           "comm_short": 56637,
           "net_comm": -51272,
-          "cot_index": 18.2,
+          "cot_index": 16.4,
           "wow_change": 2883
         },
         {
@@ -4263,7 +4305,7 @@
           "comm_long": 4833,
           "comm_short": 57902,
           "net_comm": -53069,
-          "cot_index": 7.3,
+          "cot_index": 6.6,
           "wow_change": 1928
         },
         {
@@ -4305,7 +4347,7 @@
           "comm_long": 6766,
           "comm_short": 59792,
           "net_comm": -53026,
-          "cot_index": 8.0,
+          "cot_index": 7.2,
           "wow_change": -2466
         },
         {
@@ -4326,7 +4368,7 @@
           "comm_long": 5324,
           "comm_short": 55215,
           "net_comm": -49891,
-          "cot_index": 17.3,
+          "cot_index": 15.6,
           "wow_change": 2887
         },
         {
@@ -4347,7 +4389,7 @@
           "comm_long": 5232,
           "comm_short": 54417,
           "net_comm": -49185,
-          "cot_index": 6.4,
+          "cot_index": 5.8,
           "wow_change": -290
         },
         {
@@ -4368,7 +4410,7 @@
           "comm_long": 5099,
           "comm_short": 54947,
           "net_comm": -49848,
-          "cot_index": 7.5,
+          "cot_index": 6.8,
           "wow_change": -3965
         },
         {
@@ -4389,7 +4431,7 @@
           "comm_long": 5748,
           "comm_short": 51162,
           "net_comm": -45414,
-          "cot_index": 22.5,
+          "cot_index": 20.3,
           "wow_change": 809
         },
         {
@@ -4410,79 +4452,79 @@
           "comm_long": 5050,
           "comm_short": 53404,
           "net_comm": -48354,
-          "cot_index": 19.4,
-          "wow_change": -3007
-        },
-        {
-          "date": "2025-12-02",
-          "lev_long": 5302,
-          "lev_short": 8541,
-          "net_lev": -3239,
-          "asset_long": 5017,
-          "asset_short": 49343,
-          "net_asset": -44326,
-          "dealer_long": 49892,
-          "dealer_short": 1796,
-          "nonrept_long": 14257,
-          "nonrept_short": 15320,
-          "net_noncomm": -47565,
-          "noncomm_long": 5302,
-          "noncomm_short": 8541,
-          "comm_long": 5017,
-          "comm_short": 49343,
-          "net_comm": -44326,
-          "cot_index": 30.8,
-          "wow_change": -2292
-        },
-        {
-          "date": "2025-11-25",
-          "lev_long": 6919,
-          "lev_short": 7522,
-          "net_lev": -603,
-          "asset_long": 4474,
-          "asset_short": 49144,
-          "net_asset": -44670,
-          "dealer_long": 50282,
-          "dealer_short": 1747,
-          "nonrept_long": 13629,
-          "nonrept_short": 17383,
-          "net_noncomm": -45273,
-          "noncomm_long": 6919,
-          "noncomm_short": 7522,
-          "comm_long": 4474,
-          "comm_short": 49144,
-          "net_comm": -44670,
-          "cot_index": 39.5,
+          "cot_index": 17.5,
           "wow_change": 0
         }
       ],
       "latest": {
-        "date": "2026-11-17",
-        "lev_long": 6538,
-        "lev_short": 26301,
-        "net_lev": -19763,
-        "asset_long": 31323,
-        "asset_short": 42527,
-        "net_asset": -11204,
-        "dealer_long": 65015,
-        "dealer_short": 22220,
-        "nonrept_long": 11651,
-        "nonrept_short": 24208,
-        "net_noncomm": -30967,
-        "noncomm_long": 6538,
-        "noncomm_short": 26301,
-        "comm_long": 31323,
-        "comm_short": 42527,
-        "net_comm": -11204,
-        "cot_index": 93.5,
-        "wow_change": -1728
+        "date": "2026-12-01",
+        "lev_long": 9983,
+        "lev_short": 22038,
+        "net_lev": -12055,
+        "asset_long": 21653,
+        "asset_short": 36280,
+        "net_asset": -14627,
+        "dealer_long": 72551,
+        "dealer_short": 37485,
+        "nonrept_long": 12182,
+        "nonrept_short": 21184,
+        "net_noncomm": -26682,
+        "noncomm_long": 9983,
+        "noncomm_short": 22038,
+        "comm_long": 21653,
+        "comm_short": 36280,
+        "net_comm": -14627,
+        "cot_index": 98.9,
+        "wow_change": -326
       },
-      "52w_high": -29239,
+      "52w_high": -26356,
       "52w_low": -55722,
-      "cot_index": 93.5
+      "cot_index": 98.9
     },
     "CAD": {
       "weeks": [
+        {
+          "date": "2026-12-01",
+          "lev_long": 34581,
+          "lev_short": 98937,
+          "net_lev": -64356,
+          "asset_long": 77773,
+          "asset_short": 105892,
+          "net_asset": -28119,
+          "dealer_long": 161203,
+          "dealer_short": 63324,
+          "nonrept_long": 28619,
+          "nonrept_short": 39958,
+          "net_noncomm": -92475,
+          "noncomm_long": 34581,
+          "noncomm_short": 98937,
+          "comm_long": 77773,
+          "comm_short": 105892,
+          "net_comm": -28119,
+          "cot_index": 47.1,
+          "wow_change": -29669
+        },
+        {
+          "date": "2026-11-24",
+          "lev_long": 36362,
+          "lev_short": 108159,
+          "net_lev": -71797,
+          "asset_long": 114837,
+          "asset_short": 105846,
+          "net_asset": 8991,
+          "dealer_long": 149969,
+          "dealer_short": 81864,
+          "nonrept_long": 27012,
+          "nonrept_short": 39880,
+          "net_noncomm": -62806,
+          "noncomm_long": 36362,
+          "noncomm_short": 108159,
+          "comm_long": 114837,
+          "comm_short": 105846,
+          "net_comm": 8991,
+          "cot_index": 59.7,
+          "wow_change": 3947
+        },
         {
           "date": "2026-11-17",
           "lev_long": 33563,
@@ -5531,78 +5573,78 @@
           "comm_short": 108747,
           "net_comm": -76035,
           "cot_index": 22.6,
-          "wow_change": 20411
-        },
-        {
-          "date": "2025-12-02",
-          "lev_long": 14900,
-          "lev_short": 90624,
-          "net_lev": -75724,
-          "asset_long": 32930,
-          "asset_short": 128042,
-          "net_asset": -95112,
-          "dealer_long": 179574,
-          "dealer_short": 8419,
-          "nonrept_long": 25057,
-          "nonrept_short": 34160,
-          "net_noncomm": -170836,
-          "noncomm_long": 14900,
-          "noncomm_short": 90624,
-          "comm_long": 32930,
-          "comm_short": 128042,
-          "net_comm": -95112,
-          "cot_index": 13.9,
-          "wow_change": -4338
-        },
-        {
-          "date": "2025-11-25",
-          "lev_long": 20320,
-          "lev_short": 92799,
-          "net_lev": -72479,
-          "asset_long": 36048,
-          "asset_short": 130067,
-          "net_asset": -94019,
-          "dealer_long": 178903,
-          "dealer_short": 9346,
-          "nonrept_long": 22975,
-          "nonrept_short": 36021,
-          "net_noncomm": -166498,
-          "noncomm_long": 20320,
-          "noncomm_short": 92799,
-          "comm_long": 36048,
-          "comm_short": 130067,
-          "net_comm": -94019,
-          "cot_index": 15.7,
           "wow_change": 0
         }
       ],
       "latest": {
-        "date": "2026-11-17",
-        "lev_long": 33563,
-        "lev_short": 105681,
-        "net_lev": -72118,
-        "asset_long": 121071,
-        "asset_short": 115706,
-        "net_asset": 5365,
-        "dealer_long": 148876,
-        "dealer_short": 80173,
-        "nonrept_long": 29055,
-        "nonrept_short": 40227,
-        "net_noncomm": -66753,
-        "noncomm_long": 33563,
-        "noncomm_short": 105681,
-        "comm_long": 121071,
-        "comm_short": 115706,
-        "net_comm": 5365,
-        "cot_index": 58.0,
-        "wow_change": -13028
+        "date": "2026-12-01",
+        "lev_long": 34581,
+        "lev_short": 98937,
+        "net_lev": -64356,
+        "asset_long": 77773,
+        "asset_short": 105892,
+        "net_asset": -28119,
+        "dealer_long": 161203,
+        "dealer_short": 63324,
+        "nonrept_long": 28619,
+        "nonrept_short": 39958,
+        "net_noncomm": -92475,
+        "noncomm_long": 34581,
+        "noncomm_short": 98937,
+        "comm_long": 77773,
+        "comm_short": 105892,
+        "net_comm": -28119,
+        "cot_index": 47.1,
+        "wow_change": -29669
       },
       "52w_high": 32353,
       "52w_low": -203655,
-      "cot_index": 58.0
+      "cot_index": 47.1
     },
     "AUD": {
       "weeks": [
+        {
+          "date": "2026-12-01",
+          "lev_long": 61673,
+          "lev_short": 52052,
+          "net_lev": 9621,
+          "asset_long": 65637,
+          "asset_short": 203197,
+          "net_asset": -137560,
+          "dealer_long": 204529,
+          "dealer_short": 80738,
+          "nonrept_long": 24918,
+          "nonrept_short": 23950,
+          "net_noncomm": -127939,
+          "noncomm_long": 61673,
+          "noncomm_short": 52052,
+          "comm_long": 65637,
+          "comm_short": 203197,
+          "net_comm": -137560,
+          "cot_index": 6.8,
+          "wow_change": 13362
+        },
+        {
+          "date": "2026-11-24",
+          "lev_long": 75956,
+          "lev_short": 39976,
+          "net_lev": 35980,
+          "asset_long": 67504,
+          "asset_short": 244785,
+          "net_asset": -177281,
+          "dealer_long": 174892,
+          "dealer_short": 39283,
+          "nonrept_long": 25525,
+          "nonrept_short": 21989,
+          "net_noncomm": -141301,
+          "noncomm_long": 75956,
+          "noncomm_short": 39976,
+          "comm_long": 67504,
+          "comm_short": 244785,
+          "net_comm": -177281,
+          "cot_index": 1.4,
+          "wow_change": 3444
+        },
         {
           "date": "2026-11-17",
           "lev_long": 80426,
@@ -6651,78 +6693,78 @@
           "comm_short": 109282,
           "net_comm": -61986,
           "cot_index": 40.8,
-          "wow_change": 42324
-        },
-        {
-          "date": "2025-12-02",
-          "lev_long": 31459,
-          "lev_short": 49128,
-          "net_lev": -17669,
-          "asset_long": 39761,
-          "asset_short": 107839,
-          "net_asset": -68078,
-          "dealer_long": 71440,
-          "dealer_short": 6506,
-          "nonrept_long": 30927,
-          "nonrept_short": 17815,
-          "net_noncomm": -85747,
-          "noncomm_long": 31459,
-          "noncomm_short": 49128,
-          "comm_long": 39761,
-          "comm_short": 107839,
-          "net_comm": -68078,
-          "cot_index": 23.8,
-          "wow_change": 865
-        },
-        {
-          "date": "2025-11-25",
-          "lev_long": 32135,
-          "lev_short": 49693,
-          "net_lev": -17558,
-          "asset_long": 36900,
-          "asset_short": 105954,
-          "net_asset": -69054,
-          "dealer_long": 77673,
-          "dealer_short": 4923,
-          "nonrept_long": 28540,
-          "nonrept_short": 19916,
-          "net_noncomm": -86612,
-          "noncomm_long": 32135,
-          "noncomm_short": 49693,
-          "comm_long": 36900,
-          "comm_short": 105954,
-          "net_comm": -69054,
-          "cot_index": 23.4,
           "wow_change": 0
         }
       ],
       "latest": {
-        "date": "2026-11-17",
-        "lev_long": 80426,
-        "lev_short": 42446,
-        "net_lev": 37980,
-        "asset_long": 64999,
-        "asset_short": 247724,
-        "net_asset": -182725,
-        "dealer_long": 172185,
-        "dealer_short": 37925,
-        "nonrept_long": 28523,
-        "nonrept_short": 20970,
-        "net_noncomm": -144745,
-        "noncomm_long": 80426,
-        "noncomm_short": 42446,
-        "comm_long": 64999,
-        "comm_short": 247724,
-        "net_comm": -182725,
-        "cot_index": 0.0,
-        "wow_change": -38357
+        "date": "2026-12-01",
+        "lev_long": 61673,
+        "lev_short": 52052,
+        "net_lev": 9621,
+        "asset_long": 65637,
+        "asset_short": 203197,
+        "net_asset": -137560,
+        "dealer_long": 204529,
+        "dealer_short": 80738,
+        "nonrept_long": 24918,
+        "nonrept_short": 23950,
+        "net_noncomm": -127939,
+        "noncomm_long": 61673,
+        "noncomm_short": 52052,
+        "comm_long": 65637,
+        "comm_short": 203197,
+        "net_comm": -137560,
+        "cot_index": 6.8,
+        "wow_change": 13362
       },
       "52w_high": 103402,
       "52w_low": -144745,
-      "cot_index": 0.0
+      "cot_index": 6.8
     },
     "NZD": {
       "weeks": [
+        {
+          "date": "2026-12-01",
+          "lev_long": 15638,
+          "lev_short": 34645,
+          "net_lev": -19007,
+          "asset_long": 9631,
+          "asset_short": 59987,
+          "net_asset": -50356,
+          "dealer_long": 118483,
+          "dealer_short": 42596,
+          "nonrept_long": 3915,
+          "nonrept_short": 8672,
+          "net_noncomm": -69363,
+          "noncomm_long": 15638,
+          "noncomm_short": 34645,
+          "comm_long": 9631,
+          "comm_short": 59987,
+          "net_comm": -50356,
+          "cot_index": 16.5,
+          "wow_change": 3319
+        },
+        {
+          "date": "2026-11-24",
+          "lev_long": 13914,
+          "lev_short": 34986,
+          "net_lev": -21072,
+          "asset_long": 10935,
+          "asset_short": 62545,
+          "net_asset": -51610,
+          "dealer_long": 106378,
+          "dealer_short": 27846,
+          "nonrept_long": 10022,
+          "nonrept_short": 13617,
+          "net_noncomm": -72682,
+          "noncomm_long": 13914,
+          "noncomm_short": 34986,
+          "comm_long": 10935,
+          "comm_short": 62545,
+          "net_comm": -51610,
+          "cot_index": 13.0,
+          "wow_change": -1563
+        },
         {
           "date": "2026-11-17",
           "lev_long": 12351,
@@ -7771,78 +7813,78 @@
           "comm_short": 65415,
           "net_comm": -59139,
           "cot_index": 19.1,
-          "wow_change": -3073
-        },
-        {
-          "date": "2025-12-02",
-          "lev_long": 21104,
-          "lev_short": 23040,
-          "net_lev": -1936,
-          "asset_long": 6494,
-          "asset_short": 68478,
-          "net_asset": -61984,
-          "dealer_long": 66759,
-          "dealer_short": 593,
-          "nonrept_long": 3568,
-          "nonrept_short": 6379,
-          "net_noncomm": -63920,
-          "noncomm_long": 21104,
-          "noncomm_short": 23040,
-          "comm_long": 6494,
-          "comm_short": 68478,
-          "net_comm": -61984,
-          "cot_index": 22.4,
-          "wow_change": -815
-        },
-        {
-          "date": "2025-11-25",
-          "lev_long": 25496,
-          "lev_short": 25058,
-          "net_lev": 438,
-          "asset_long": 6424,
-          "asset_short": 69967,
-          "net_asset": -63543,
-          "dealer_long": 65777,
-          "dealer_short": 363,
-          "nonrept_long": 3857,
-          "nonrept_short": 5891,
-          "net_noncomm": -63105,
-          "noncomm_long": 25496,
-          "noncomm_short": 25058,
-          "comm_long": 6424,
-          "comm_short": 69967,
-          "net_comm": -63543,
-          "cot_index": 23.3,
           "wow_change": 0
         }
       ],
       "latest": {
-        "date": "2026-11-17",
-        "lev_long": 12351,
-        "lev_short": 35946,
-        "net_lev": -23595,
-        "asset_long": 11239,
-        "asset_short": 58763,
-        "net_asset": -47524,
-        "dealer_long": 100933,
-        "dealer_short": 28025,
-        "nonrept_long": 4630,
-        "nonrept_short": 7067,
-        "net_noncomm": -71119,
-        "noncomm_long": 12351,
-        "noncomm_short": 35946,
-        "comm_long": 11239,
-        "comm_short": 58763,
-        "net_comm": -47524,
-        "cot_index": 14.7,
-        "wow_change": -5259
+        "date": "2026-12-01",
+        "lev_long": 15638,
+        "lev_short": 34645,
+        "net_lev": -19007,
+        "asset_long": 9631,
+        "asset_short": 59987,
+        "net_asset": -50356,
+        "dealer_long": 118483,
+        "dealer_short": 42596,
+        "nonrept_long": 3915,
+        "nonrept_short": 8672,
+        "net_noncomm": -69363,
+        "noncomm_long": 15638,
+        "noncomm_short": 34645,
+        "comm_long": 9631,
+        "comm_short": 59987,
+        "net_comm": -50356,
+        "cot_index": 16.5,
+        "wow_change": 3319
       },
       "52w_high": 8404,
       "52w_low": -84769,
-      "cot_index": 14.7
+      "cot_index": 16.5
     },
     "USD": {
       "weeks": [
+        {
+          "date": "2026-12-01",
+          "lev_long": 18752,
+          "lev_short": 20298,
+          "net_lev": -1546,
+          "asset_long": 21793,
+          "asset_short": 2239,
+          "net_asset": 19554,
+          "dealer_long": 4282,
+          "dealer_short": 25110,
+          "nonrept_long": 3838,
+          "nonrept_short": 1725,
+          "net_noncomm": 18008,
+          "noncomm_long": 18752,
+          "noncomm_short": 20298,
+          "comm_long": 21793,
+          "comm_short": 2239,
+          "net_comm": 19554,
+          "cot_index": 86.6,
+          "wow_change": 192
+        },
+        {
+          "date": "2026-11-24",
+          "lev_long": 20257,
+          "lev_short": 20822,
+          "net_lev": -565,
+          "asset_long": 21753,
+          "asset_short": 3372,
+          "net_asset": 18381,
+          "dealer_long": 5024,
+          "dealer_short": 25055,
+          "nonrept_long": 3791,
+          "nonrept_short": 1632,
+          "net_noncomm": 17816,
+          "noncomm_long": 20257,
+          "noncomm_short": 20822,
+          "comm_long": 21753,
+          "comm_short": 3372,
+          "net_comm": 18381,
+          "cot_index": 86.1,
+          "wow_change": 239
+        },
         {
           "date": "2026-11-17",
           "lev_long": 21235,
@@ -8891,75 +8933,33 @@
           "comm_short": 2250,
           "net_comm": 4531,
           "cot_index": 0.0,
-          "wow_change": -14
-        },
-        {
-          "date": "2025-12-02",
-          "lev_long": 6466,
-          "lev_short": 29734,
-          "net_lev": -23268,
-          "asset_long": 8702,
-          "asset_short": 2149,
-          "net_asset": 6553,
-          "dealer_long": 18313,
-          "dealer_short": 52,
-          "nonrept_long": 3444,
-          "nonrept_short": 2630,
-          "net_noncomm": -16715,
-          "noncomm_long": 6466,
-          "noncomm_short": 29734,
-          "comm_long": 8702,
-          "comm_short": 2149,
-          "net_comm": 6553,
-          "cot_index": 0.0,
-          "wow_change": -576
-        },
-        {
-          "date": "2025-11-25",
-          "lev_long": 8860,
-          "lev_short": 33645,
-          "net_lev": -24785,
-          "asset_long": 10347,
-          "asset_short": 1701,
-          "net_asset": 8646,
-          "dealer_long": 18234,
-          "dealer_short": 0,
-          "nonrept_long": 3239,
-          "nonrept_short": 2775,
-          "net_noncomm": -16139,
-          "noncomm_long": 8860,
-          "noncomm_short": 33645,
-          "comm_long": 10347,
-          "comm_short": 1701,
-          "net_comm": 8646,
-          "cot_index": 1.5,
           "wow_change": 0
         }
       ],
       "latest": {
-        "date": "2026-11-17",
-        "lev_long": 21235,
-        "lev_short": 22486,
-        "net_lev": -1251,
-        "asset_long": 21937,
-        "asset_short": 3109,
-        "net_asset": 18828,
-        "dealer_long": 5429,
-        "dealer_short": 25109,
-        "nonrept_long": 4150,
-        "nonrept_short": 1614,
-        "net_noncomm": 17577,
-        "noncomm_long": 21235,
-        "noncomm_short": 22486,
-        "comm_long": 21937,
-        "comm_short": 3109,
-        "net_comm": 18828,
-        "cot_index": 85.5,
-        "wow_change": -1717
+        "date": "2026-12-01",
+        "lev_long": 18752,
+        "lev_short": 20298,
+        "net_lev": -1546,
+        "asset_long": 21793,
+        "asset_short": 2239,
+        "net_asset": 19554,
+        "dealer_long": 4282,
+        "dealer_short": 25110,
+        "nonrept_long": 3838,
+        "nonrept_short": 1725,
+        "net_noncomm": 18008,
+        "noncomm_long": 18752,
+        "noncomm_short": 20298,
+        "comm_long": 21793,
+        "comm_short": 2239,
+        "net_comm": 19554,
+        "cot_index": 86.6,
+        "wow_change": 192
       },
       "52w_high": 23374,
       "52w_low": -16729,
-      "cot_index": 85.5
+      "cot_index": 86.6
     }
   }
 }
